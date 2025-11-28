@@ -87,7 +87,7 @@ public class PropertyUI {
             return;
         }
 
-        // ADD & SAVE PROPERTY
+       
         int id = service.getAll().size() + 1;
         Property p = new Property(id, base, area, age, inCity);
         service.addProperty(p);

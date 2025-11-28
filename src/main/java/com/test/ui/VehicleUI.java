@@ -11,7 +11,7 @@ public class VehicleUI {
     public VehicleService service = new VehicleService();
     public InputValidator val = new InputValidator();
 
-    // Safe integer input
+
     private int getSafeInt(String msg) {
         while (true) {
             System.out.print(msg);
@@ -21,7 +21,7 @@ public class VehicleUI {
         }
     }
 
-    // Safe double input
+
     private double getSafeDouble(String msg) {
         while (true) {
             System.out.print(msg);
@@ -64,7 +64,7 @@ public class VehicleUI {
         }
     }
 
-    // --------------------------- ADD VEHICLE ---------------------------
+   
     public void addVehicle() {
 
         // Registration
@@ -105,7 +105,7 @@ public class VehicleUI {
             break;
         }
 
-        // Seats
+      
         int seats;
         while (true) {
             seats = getSafeInt("ENTER SEATING CAPACITY (2–50) - ");
@@ -114,7 +114,7 @@ public class VehicleUI {
             else break;
         }
 
-        // Type
+      
         int type;
         while (true) {
             System.out.println("1.PETROL  2.DIESEL  3.CNG/LPG");
@@ -124,7 +124,7 @@ public class VehicleUI {
             else break;
         }
 
-        // Cost
+  
         double cost;
         while (true) {
             cost = getSafeDouble("ENTER PURCHASE COST (50000–1000000) - ");
@@ -140,7 +140,6 @@ public class VehicleUI {
         System.out.println("✅ Vehicle added successfully!");
     }
 
-    // --------------------------- CALCULATE TAX ---------------------------
     public void calcVehicleTax() {
         displayAll();
 

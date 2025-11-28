@@ -1,5 +1,5 @@
 package com.test.model;
-
+//vehicle
 
 public class Vehicle {
     private String regNo;

@@ -1,7 +1,7 @@
 package com.test.model;
 
 
-
+//property
 public class Property {
     private int id;
     private double basePrice;

@@ -8,7 +8,7 @@ public class MenuUI {
 
     public void start() {
 
-        showWelcomeScreen();   // Added clean welcome page
+        showWelcomeScreen();   
 
         System.out.print("USERNAME - ");
         String u = sc.nextLine();
@@ -24,9 +24,7 @@ public class MenuUI {
         showMainMenu();
     }
 
-    // ==========================================================
-    // WELCOME SCREEN (NEW)
-    // ==========================================================
+   
     private void showWelcomeScreen() {
 
         String border = repeat("-", 50);
@@ -41,9 +39,7 @@ public class MenuUI {
         System.out.println();
     }
 
-    // ==========================================================
-    // MAIN MENU (Updated with safe input handling)
-    // ==========================================================
+
     public void showMainMenu() {
 
         PropertyUI propertyUI = new PropertyUI();
@@ -60,7 +56,7 @@ public class MenuUI {
             System.out.println("4. EXIT");
             System.out.print("Enter your choice: ");
 
-            String input = sc.nextLine();  // safer than nextInt()
+            String input = sc.nextLine();  
 
             switch (input) {
                 case "1":
@@ -82,9 +78,7 @@ public class MenuUI {
         }
     }
 
-    // ==========================================================
-    // UTILITY FUNCTIONS (for formatting)
-    // ==========================================================
+   
     private String repeat(String ch, int count) {
         return ch.repeat(count);
     }

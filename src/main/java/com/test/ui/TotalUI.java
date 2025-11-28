@@ -12,7 +12,7 @@ public class TotalUI {
         this.propertyService = ps;
         this.vehicleService = vs;
     }
-
+//ui
     public void showTotal() {
 
         double p = propertyService.getTotalPropertyTax();

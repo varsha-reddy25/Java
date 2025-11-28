@@ -6,7 +6,7 @@ import java.util.ArrayList;
 
 import com.test.model.Vehicle;
 
-
+//service
 public class VehicleService {
 
     ArrayList<Vehicle> vehicles = new ArrayList<>();

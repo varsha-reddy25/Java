@@ -5,7 +5,7 @@ package com.test.service;
 import java.util.ArrayList;
 
 import com.test.model.Property;
-
+//service
 
 public class PropertyService {
 
